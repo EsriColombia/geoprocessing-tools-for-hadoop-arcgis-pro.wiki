@@ -1,4 +1,4 @@
-* [[Wiki Inicio|Inicio]]
+* [[Wiki Inicio|Home]]
 
 **Tutoriales**
 

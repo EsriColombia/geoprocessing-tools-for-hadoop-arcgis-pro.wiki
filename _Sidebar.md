@@ -1,6 +1,6 @@
 * [[Wiki Inicio|Inicio]]
 
-**Tutorials**
+**Tutoriales**
 
 **Toolkit Libraries (Referencia ESRI Inc.**
 * [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop)
